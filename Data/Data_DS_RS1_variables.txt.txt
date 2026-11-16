@@ -1,0 +1,13 @@
+sub = subject ID within each study
+sub_glm = generic subject ID for the joint sample
+sex = sex at birth [0=female, 1=male]
+age = age
+age_group= age group (young, middle)
+sample = data sample (DS: discovery sample; RS: replication sample 1)
+study = study ID within each sample
+aPES_look = absolute pattern expression scores of the reappraisal signature during look condition
+aPES_reap = absolute pattern expression scores of the reappraisal signatureduring regulate condition
+rPES = relative pattern expression scores scores of the reappraisal signature (regulate - look)
+emo_reactivity = absolute pattern expression of a independent negative emotion signature during look condition
+rs_zscore = Z-scored regulatory success from emotion regulation task
+

@@ -6,8 +6,9 @@ Correspondence to ruien.wang@queensu.ca or anita.tusche@queensu.ca, feel free to
 
 ### Code
 * Demo code for applying the ER signature using CanlabCore toolbox.
-* Demo code for running linear mixed models (LMM) using relative pattern expression to predict regulation success
+* Demo code for running linear mixed models (LMM) using relative pattern expression to predict regulation success.
 
 ### Data
-* Contrast Map 
+* Contrast Map for RS1 Study 10 (Contrast map for DS is available at Neurovault [(https://neurovault.org/collections/16266/)], data access to RS2: [https://cam-can.mrc-cbu.cam.ac.uk/])
+* 
 
